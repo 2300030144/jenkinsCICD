@@ -1,0 +1,25 @@
+{
+  "name": "jenkinscicd",
+  "version": "0.0.1",
+  "private": true,
+  "homepage": "https://2300030144.github.io/jenkinsCICD",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.3",
+    "@vitejs/plugin-react-swc": "^3.7.1",
+    "gh-pages": "^6.3.0",
+    "typescript": "^5.6.3",
+    "vite": "^7.1.5"
+  }
+}
